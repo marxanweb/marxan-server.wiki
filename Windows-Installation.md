@@ -17,5 +17,7 @@ Windows installation on Windows Server® 2008 R2
 `psql -U postgres -c "CREATE EXTENSION IF NOT EXISTS postgis_topology;"`
 11. Import the data  
 `psql -h 127.0.0.1 -d marxanserver -U jrc -f C:\Users\a_cottam\marxan-server-0.32\dump.sql`
-12. Start the marxan-server  
+12. Start PostGIS
+`net start postgresql-9.3.25`
+13. Start the marxan-server  
 `(base) C:\Users\a_cottam\marxan-server-0.32\> python webAPI_tornado.py`
