@@ -8,7 +8,7 @@
 `pip install mapbox`
 6. Download and run Postgresql 9.3.25 installer for windows from [here](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 7. Install PostGIS Spatial Extensions at the end of the Postgresql installer (make sure you select 'Yes' when it asks 'Would you like us to register the GDAL_DATA environment variable?') 
-8. Run Anaconda command prompt, navigate to the PostgreSQL bin folder and create the PostGIS user  
+8. Run Anaconda command prompt, navigate to the PostgreSQL bin folder and create the PostGIS user (with password thargal88)    
 `(base) C:\Program Files\PostgreSQL\9.3\bin>createuser -P -s -U postgres jrc`
 9. Create the PostGIS database  
 `(base) C:\Program Files\PostgreSQL\9.3\bin>createdb -T template0 -U postgres marxanserver`
