@@ -21,3 +21,11 @@ Windows installation on Windows Server® 2008 R2
 `net start postgresql-9.3.25`
 13. Start the marxan-server  
 `(base) C:\Users\a_cottam\marxan-server-0.32\> python webAPI_tornado.py`
+
+Troubleshooting  
+UnsatisfiableError: The following specifications were found to be in conflict: 
+  - gdal -> numpy 1.8* -> python 2.6* -> vc 9
+  - python 3.6*
+Use "conda info <package>" to see the dependencies for each package.
+
+This is because you are using Anaconda3 instead of Anaconda2.
