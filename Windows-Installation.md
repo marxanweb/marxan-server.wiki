@@ -30,3 +30,6 @@ UnsatisfiableError: The following specifications were found to be in conflict:
 Use "conda info <package>" to see the dependencies for each package.
 
 This is because you are using Anaconda3 instead of Anaconda2.
+
+Stopping the Server without a Break key:  
+Try CTRL + Fn + Pause
