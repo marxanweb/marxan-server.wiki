@@ -3,7 +3,7 @@ Windows installation on Windows Server® 2008 R2
 2. Download source files and extract (e.g. to C:\Users\a_cottam\marxan-server-0.32)
 3. Install miniconda Python 2.7 from [here](https://docs.conda.io/en/latest/miniconda.html)
 4. Run Anaconda command prompt and install Python dependencies  
-`conda install tornado psycopg2 pandas gdal `
+`conda install tornado psycopg2 pandas gdal colorama `
 5. Install MapBox client  
 `pip install mapbox`
 6. Download and run Postgresql 9.3.25 installer for windows from [here](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
