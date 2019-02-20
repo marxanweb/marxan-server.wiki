@@ -1,4 +1,4 @@
-Windows installation on Windows Server® 2008 R2
+# Windows installation on Windows Server® 2008 R2
 1. Install Chrome and disable enhanced security
 2. Download source files and extract (e.g. to C:\Users\a_cottam\marxan-server-0.32)
 3. Install miniconda Python 2.7 from [here](https://docs.conda.io/en/latest/miniconda.html)
@@ -22,7 +22,7 @@ Windows installation on Windows Server® 2008 R2
 13. Start the marxan-server  
 `(base) C:\Users\a_cottam\marxan-server-0.32\> python webAPI_tornado.py`
 
-Troubleshooting  
+# Troubleshooting  
 UnsatisfiableError: The following specifications were found to be in conflict: 
   - gdal -> numpy 1.8* -> python 2.6* -> vc 9
   - python 3.6*
