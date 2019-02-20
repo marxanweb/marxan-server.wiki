@@ -1,7 +1,7 @@
 Windows installation on Windows Server® 2008 R2
 1. Install Chrome and disable enhanced security
 2. Download source files and extract (e.g. to C:\Users\a_cottam\marxan-server-0.32)
-3. Install miniconda from [here](https://docs.conda.io/en/latest/miniconda.html)
+3. Install miniconda Python 2.7 from [here](https://docs.conda.io/en/latest/miniconda.html)
 4. Run Anaconda command prompt and install Python dependencies  
 `conda install tornado psycopg2 pandas gdal `
 5. Install MapBox client  
