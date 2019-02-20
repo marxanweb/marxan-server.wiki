@@ -19,6 +19,7 @@
 `psql -h 127.0.0.1 -d marxanserver -U jrc -f C:\Users\a_cottam\marxan-server-0.32\dump.sql`
 12. Start PostGIS  
 `net start postgresql-9.3.25`
+Or from Windows Control Panel (under Services) 
 13. Start the marxan-server  
 `(base) C:\Users\a_cottam\marxan-server-0.32\> python webAPI_tornado.py`
 
