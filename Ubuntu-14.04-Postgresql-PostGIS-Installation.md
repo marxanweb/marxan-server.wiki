@@ -1,7 +1,7 @@
 PostGIS 10.7:  
 ==============  
 sudo apt-get update  
-sudo apt-get remove postgresql-9.3 postgresql-client-9.3 postgresql-client-common postgresql-common postgresql-doc  postgresql-doc-9.3
+sudo apt-get remove postgresql-9.3 postgresql-client-9.3 postgresql-client-common postgresql-common postgresql-doc  postgresql-doc-9.3  
 sudo apt-get update  
 echo "deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main" | sudo tee /etc/apt/sources.list.d/pgdg.list  
 wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -  
