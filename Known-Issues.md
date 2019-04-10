@@ -1,1 +1,1 @@
-If you are installing Python packages into an existing Anaconda2 distribution then this may upgrade tornado to v5. Jupyter Notebooks also use tornado but an older version so you may need to upgrade some packages, e.g. package pyzmq to v17.
+1. If you are installing Python packages into an existing Anaconda2 distribution then this may upgrade tornado to v5. Jupyter Notebooks also use tornado but an older version so you may need to upgrade some packages, e.g. package pyzmq to v17.
